@@ -1,0 +1,13 @@
+{
+  "update": "umbra-exact-upload-repair49-v1",
+  "source_server_sha256": "2728f2734a7664ff0bad67c8f3da77e33417a846686e852c3b22dc46036f8e65",
+  "patched_server_sha256": "024a8d2ae439f0d65346db621ad32dec9fb6effb77626660aa173cfe3f9bbedc",
+  "changes": [
+    "paired host actions",
+    "chat-to-sound sequencing",
+    "starters",
+    "reversible known-document grouping"
+  ],
+  "private_data_changed": false,
+  "simulation_runtime_changed": false
+}

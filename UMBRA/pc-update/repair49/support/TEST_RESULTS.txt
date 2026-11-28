@@ -1,0 +1,8 @@
+Matching repair for supplied chat.zip
+15 tests passed, zero failures/errors.
+8 installer/preservation/organization cases; 6 real HTTP-handler cases; 1 exact source-addition proof.
+The supplied newer macro editor, bulk volume editing and audio/library/output behavior remain covered.
+Read-only preview, exact-source refusal, stopped-server gate, CRLF acceptance, idempotence, simulated write-failure rollback, verified document grouping/restore and symlink protection passed.
+New Sonar/Moments/chat-sound routes exercise actual authentication/origin gates with fake device adapters and generated audio.
+No actual PC deployment, Windows BAT execution, GG/Windows audio or native-device test occurred.
+Android source and APK are unchanged; previous 3.4 tests were not rerun or recounted here.

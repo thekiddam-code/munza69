@@ -1,0 +1,20 @@
+test_auth_origin_and_pc_only_editor_guards_still_apply (test_repair.HttpTests.test_auth_origin_and_pc_only_editor_guards_still_apply) ... ok
+test_existing_bulk_volume_edit_preserves_output_and_audio_bytes (test_repair.HttpTests.test_existing_bulk_volume_edit_preserves_output_and_audio_bytes) ... ok
+test_existing_macro_editor_revision_and_input_timing_are_preserved (test_repair.HttpTests.test_existing_macro_editor_revision_and_input_timing_are_preserved) ... ok
+test_new_chat_sound_uses_original_enter_then_original_sound_player_output (test_repair.HttpTests.test_new_chat_sound_uses_original_enter_then_original_sound_player_output) ... ok
+test_new_moments_endpoint_uses_saved_binding_without_claiming_clip (test_repair.HttpTests.test_new_moments_endpoint_uses_saved_binding_without_claiming_clip) ... ok
+test_new_sonar_endpoint_confirms_four_routes_and_keeps_mic (test_repair.HttpTests.test_new_sonar_endpoint_confirms_four_routes_and_keeps_mic) ... ok
+test_apply_preserves_every_original_unmodified_file_and_is_idempotent (test_repair.InstallTests.test_apply_preserves_every_original_unmodified_file_and_is_idempotent) ... ok
+test_check_only_is_read_only_and_detects_missing_apis (test_repair.InstallTests.test_check_only_is_read_only_and_detects_missing_apis) ... ok
+test_linked_output_parent_is_refused_before_changes (test_repair.InstallTests.test_linked_output_parent_is_refused_before_changes) ... ok
+test_newer_or_wrong_folder_is_refused_without_changes (test_repair.InstallTests.test_newer_or_wrong_folder_is_refused_without_changes) ... ok
+test_normalized_crlf_source_is_accepted_and_exact_original_restored (test_repair.InstallTests.test_normalized_crlf_source_is_accepted_and_exact_original_restored) ... ok
+test_running_server_is_not_killed_or_modified (test_repair.InstallTests.test_running_server_is_not_killed_or_modified) ... ok
+test_verified_document_move_and_restore_keep_unknown_modified_and_data_in_place (test_repair.InstallTests.test_verified_document_move_and_restore_keep_unknown_modified_and_data_in_place) ... ok
+test_write_failure_rolls_back_code_and_retains_private_data (test_repair.InstallTests.test_write_failure_rolls_back_code_and_retains_private_data) ... ok
+test_only_reviewed_additions_change_uploaded_server (test_repair.SourceTests.test_only_reviewed_additions_change_uploaded_server) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.765s
+
+OK

@@ -1,0 +1,31 @@
+ICARUS / UMBRA - START HERE
+
+Double-click 00_START_SERVER.bat in THIS folder.
+Keep its console open. It uses your existing server, port 8765, private settings,
+pairing, soundboard library and simulation. It does not install dependencies.
+The original Start_Remote_Deck.bat is also retained.
+
+Keep your existing browser profile, host address and port. Do not clear site data.
+Do not run a second server or open a fresh voyage if your original crew is missing.
+
+Code update: Sonar/Arctis action, Moments Save Clip request/file observation,
+and sound-after-Rocket-League-chat endpoints have been added to your exact server.
+Existing macro editor, bulk sound editing/import, fullscreen soundboard and audio
+files were retained. Use Mobile 3.4 (version code 10) for the Android features.
+
+Run 02_HOST_ACTION_SETUP.bat only if you need to set the real Moments storage
+folder or change the saved Save Clip macro. Match the macro in GG Moments.
+Blank answers preserve existing settings. No soundboard output preference is reset.
+Save Clip still uses synthetic scan codes and may be rejected by GG. Test actual
+recording in Moments with capture active; a hotkey acknowledgment is not a clip.
+
+Recognized, unchanged historical documents were grouped under _UMBRA_DOCUMENTATION.
+Their original bytes are retained. Historical paths in them refer to this main
+folder. Developer/unknown files and every runtime/data folder were left in place.
+_UMBRA_TOOLS contains setup and the applied-update record.
+_UMBRA_BACKUPS contains a reversible CODE/organization backup. Keep it private.
+No sounds, recordings, settings, pairing or voyage data were deleted or moved.
+
+Use the extracted repair kit's repair.py --restore BACKUP_PATH with the original
+installation selected if code/organization rollback is needed, while stopped.
+Rollback preserves your current settings and restores only verified code/doc moves.

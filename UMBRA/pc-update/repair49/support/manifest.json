@@ -1,0 +1,53 @@
+{
+  "source": "User-supplied chat.zip; code only, inspected November 28 2026",
+  "files": {
+    "server.py": {
+      "payload": "server.py",
+      "before": "2728f2734a7664ff0bad67c8f3da77e33417a846686e852c3b22dc46036f8e65",
+      "after": "024a8d2ae439f0d65346db621ad32dec9fb6effb77626660aa173cfe3f9bbedc"
+    },
+    "umbra_host_actions.py": {
+      "payload": "umbra_host_actions.py",
+      "before": null,
+      "after": "baf9b0d4588ec263341f3df58465bb8bcfb926622332d813f7d6ef35d9800568"
+    },
+    "umbra_chat_sounds.py": {
+      "payload": "umbra_chat_sounds.py",
+      "before": null,
+      "after": "f18c9514eaa7db4046566189fe7b7008546615bfb25941c946750ef921dffe07"
+    },
+    "00_START_SERVER.bat": {
+      "payload": "00_START_SERVER.bat",
+      "before": null,
+      "after": "3ed3ad24337e969e62e4da2f5c9da0cb2a321621cab1b00b23c98aef175d5b6e"
+    },
+    "01_START_HERE.txt": {
+      "payload": "01_START_HERE.txt",
+      "before": null,
+      "after": "c5f28e17c2f2f524b4c00b8f7143ee3efba61ab04bc4dd849d67e3d78869ecf4"
+    },
+    "02_HOST_ACTION_SETUP.bat": {
+      "payload": "02_HOST_ACTION_SETUP.bat",
+      "before": null,
+      "after": "675add58e18a5c442f3adfbea990890fe8a0ccc4883ff7d82d64a85378318c86"
+    },
+    "_UMBRA_TOOLS/configure_host_actions.py": {
+      "payload": "configure_host_actions.py",
+      "before": null,
+      "after": "2f3e68bf7f4cbbf9849595073d75d8413b5b851b6c389a09ed83eb720294588f"
+    },
+    "_UMBRA_TOOLS/APPLIED_UPDATE.json": {
+      "payload": "APPLIED_UPDATE.json",
+      "before": null,
+      "after": "959eaf685fbbc4de062726ffb34c0d0ef3b9979340740a62b705484cc6ec9f26"
+    }
+  },
+  "guards": {
+    "sound_library.py": "2a74775432e1ac128ad51287158d16c343f6f084b678f6197ce471926cc8b47f",
+    "sound_backup.py": "e5a22343f67d5d2775e182c4e80200bbe704ef65a9fb0eced5904f038f466ebf",
+    "sound_service.py": "38e6ed20b2c5f63f1458d680b72f20bc8c0693dad156bae4229ad7f1e8c68554",
+    "web/umbra/soundboard.js": "a109241c80495332c2521ca88784d20abe5d7a315ab856905e727e9d63a78a66",
+    "requirements.txt": "3dd40988330002f37cd1f2b2b80e65ee3919798dc38771b00fed572a4d659f9e",
+    "Start_Remote_Deck.bat": "ffbd4b2e6d561ad162547e4f32c0de891915a6d3876ba6d2bff427ec06df368b"
+  }
+}

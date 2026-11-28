@@ -1,0 +1,4 @@
+Public Lite reference layout plus supplied code overlay; NOT the user's full installation.
+Checked 289 existing files; 116 matching historical docs grouped, 0 changed docs retained.
+Only the reviewed server changed among original files. Every other original file retained exact bytes.
+Idempotent after apply; restore reproduced all original file bytes/locations.

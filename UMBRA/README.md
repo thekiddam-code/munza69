@@ -2,6 +2,8 @@
 
 Native Kotlin / Jetpack Compose launcher, alongside the preserved ICARUS project.
 
+**PC installer mismatch?** The [matching repair for the supplied newer Phase 4.9 server](pc-update/repair49/README.txt) preserves its macro editor and bulk edits, adds the missing APIs, and groups recognized documentation with a top-level `00_START_SERVER.bat`. It validates exact source first; it is not a replacement simulation. [Code audit](pc-update/repair49/support/AUDIT_REPORT.md).
+
 **New in 3.4:** optional sound after Rocket League quick/text chat, selected independently in each HOME widget button editor. [Setup and limits](umbra-mobile/CHAT_SOUND34_REPORT.md) · [Required incremental PC update](pc-update/phase49-chat-sounds/README.md).
 
 **Retained from 3.3:** windowed mode uses one Fullscreen recovery button; category footers use custom vector icons. Optional silver Arctis and Save Clip tiles reuse the mixed picker. The [separate PC API update/setup](pc-update/phase49-host-actions/README.md) is required; actual Windows routing/capture verification is still pending.
