@@ -1,16 +1,39 @@
-/* Original pixel terrain presentation: only the currently observed compartment is provided. */
-(function(root){'use strict';
-function draw(c,r,options={}){const t=r.terrain||{},seed=t.seed||0,pan=r.drone?.moving?(r.drone.progress||0)*24:0;c.save();c.translate(-pan,0);c.fillStyle='#080e15';c.fillRect(0,0,440,216);const military=/military|warship|mil-spec/i.test(t.feature||''),corporate=/weyland|yutani|research|laboratory/i.test(t.feature||'');c.fillStyle=t.kind==='industrial'?(military?'#343d35':corporate?'#3b4651':'#293b3d'):'#333541';c.fillRect(0,0,440,216);
- if(t.kind==='industrial'){for(let x=0;x<440;x+=48){c.fillStyle='#17262b';c.fillRect(x,0,4,182);c.fillStyle='#516264';c.fillRect(x+6,20,34,3);}c.fillStyle='#111d23';c.fillRect(220,65,118,108);c.fillStyle='#64716b';for(let x=229;x<334;x+=24)c.fillRect(x,76,17,73);c.fillStyle='#7ab1a2';c.fillRect(236,91,6,3);c.fillStyle='#394449';c.fillRect(0,184,384,32);for(let x=0;x<440;x+=32){c.fillStyle='#71807b';c.fillRect(x,185,20,2);}c.fillStyle='#2c4443';c.fillRect(20,63,55,114);c.fillStyle='#71918b';c.fillRect(26,69,43,2);}
- else {c.fillStyle='#080f18';c.beginPath();c.moveTo(0,38);for(let x=0;x<=384;x+=24)c.lineTo(x,20+((x*7+seed*31)%49));c.lineTo(384,182);for(let x=384;x>=0;x-=24)c.lineTo(x,175+((x*3+seed*13)%21));c.closePath();c.fill();for(let i=0;i<15;i++){const x=(i*83+seed*17)%370,y=45+(i*47+seed*11)%130;c.fillStyle=i%3?'#424a54':'#647777';c.fillRect(x,y,4+i%4*3,3+i%5);}c.fillStyle='#18242a';c.fillRect(0,193,384,23);for(let i=0;i<5;i++){c.fillStyle='#526063';c.fillRect((i*73+seed*7)%370,191+i%3*5,11,3);}if(t.kind==='surface'){c.fillStyle='#030a13';c.fillRect(0,0,384,60);for(let i=0;i<28;i++){c.fillStyle='#728f96';c.fillRect((i*73)%384,(i*17)%53,1,1);}}}
-
- // Architecture comes only from this observed location's purpose; no new discoveries.
- const R=(x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h);};
- if(t.kind==='industrial'&&military){for(let x=40;x<390;x+=88){c.fillStyle='#4e594e';c.beginPath();c.moveTo(x,55);c.lineTo(x+35,37);c.lineTo(x+60,56);c.lineTo(x+60,174);c.lineTo(x+49,184);c.lineTo(x,174);c.closePath();c.fill();R(x+8,66,38,87,'#192a2e');R(x+8,157,39,5,'#a99e69');}R(0,184,440,3,'#899077');}
- else if(t.kind==='industrial'&&corporate){R(80,51,211,103,'#839390');R(86,58,199,89,'#122c39');for(let x=96;x<280;x+=38){R(x,63,3,79,'#718b8a');R(x+7,70,22,31,'#294652');}R(88,118,193,5,'#a3b8a7');R(55,155,251,23,'#4c666a');}
- else if(t.kind==='industrial'){if(/lift|shaft/i.test(t.feature||'')){R(86,48,117,136,'#08151e');for(let y=53;y<181;y+=19){R(89,y,5,16,'#8a8f82');R(189,y,5,16,'#8a8f82');R(94,y+13,95,3,'#526967');}}else{R(88,158,180,21,'#3f5557');for(let x=94;x<269;x+=14){R(x,163,9,8,'#172c35');}R(103,146,19,9,'#6f7b72');R(177,143,29,12,'#68786d');}}
- else {for(let i=0;i<8;i++){const x=(seed*37+i*51)%420,len=12+(seed+i*7)%33;c.fillStyle='#45515a';c.beginPath();c.moveTo(x,30);c.lineTo(x+14,30);c.lineTo(x+8,30+len);c.closePath();c.fill();}if(/borehole|bore shaft/i.test(t.feature||'')){R(145,66,118,146,'#01070e');R(137,68,7,144,'#607278');R(266,67,6,146,'#485e67');for(let y=83;y<198;y+=25)R(149,y,110,2,'#192e3e');}}
- c.restore();c.fillStyle='#0b1b21';c.fillRect(0,0,384,14);c.fillStyle='#99b9aa';c.font='7px monospace';c.fillText('8847-A / '+(t.feature||'OBSERVED FIELD LOCATION').toUpperCase().slice(0,42),5,10);c.fillStyle='#a4c5b2';if(r.drone){c.fillStyle='#99b9aa';c.font='7px monospace';c.fillText(r.drone.id+' / '+(r.drone.moving?'CONNECTED PASSAGE '+Math.round(r.drone.progress*100)+'%':'LOCAL SENSOR HOLD'),5,25);}
- if(t.kind==='industrial'){c.font='8px monospace';c.fillStyle=military?'#ceb777':corporate?'#a4c3ce':'#aeb69c';c.fillText(military?'RESTRICTED / MILITARY BULKHEAD':corporate?'WY / INSTALLED FACILITY':'MINING / INDUSTRIAL EQUIPMENT',82,41);if(military){for(let y=55;y<170;y+=20){c.fillStyle='#697459';c.fillRect(145,y,34,4);}}else if(corporate){c.fillStyle='#a4c3ce';c.fillRect(91,69,93,3);c.fillRect(91,72,3,52);}else if(/lift|shaft/i.test(t.feature||'')){for(let y=54;y<180;y+=17){c.fillStyle='#9f9a7d';c.fillRect(100,y,47,2);}}}if(r.drone){const progress=r.drone.progress||0;c.fillStyle='#8fc4b0';c.fillRect(5,31,Math.round(66*progress),2);c.fillText('BAT '+Math.round(r.drone.battery??0)+'% / '+(r.drone.moving?'PASSAGE '+Math.round(progress*100)+'%':'HOLD'),5,43);const phase=Math.floor((options.time||0)/125)%4;if(r.drone.moving){c.strokeStyle='#819e9a';c.strokeRect(10+Math.round(progress*12),55,355-Math.round(progress*24),136);c.fillStyle='#94b8ac';c.fillRect(365,56+phase*3,2,3);}}root.ICARUSForwardArt?.field(c,r);c.fillStyle='#a4c5b2';c.fillText('DEPTH '+(t.depth??'?')+'m · '+(r.signal||'UNAVAILABLE'),5,211);}
-root.ICARUSFieldArt={draw};
+/* Original layered field architecture. Source terrain only; no discoveries or world RNG. */
+(function(root){'use strict';const cache=new Map(),metrics={builds:0,hits:0};
+function rect(c,x,y,w,h,color){c.fillStyle=color;c.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h));}
+function noise(seed,i){let h=Math.imul((seed+17)^(i*7919),2654435761);h^=h>>>16;return (h>>>0)/4294967296;}
+function poly(c,points,color){c.fillStyle=color;c.beginPath();points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath();c.fill();}
+function rock(c,x,y,w,h,seed){poly(c,[[x,y+h],[x+w*.06,y+h*.35],[x+w*.3,y+h*.06],[x+w*.76,y],[x+w,y+h*.62],[x+w*.92,y+h]],'#34434d');poly(c,[[x+w*.06,y+h*.35],[x+w*.3,y+h*.06],[x+w*.76,y],[x+w*.53,y+h*.47]],'#62747a');poly(c,[[x+w*.53,y+h*.47],[x+w*.76,y],[x+w,y+h*.62],[x+w*.92,y+h]],'#243640');for(let i=0;i<3;i++){const yy=y+h*(.35+i*.16);rect(c,x+w*.2,yy,w*(.35+noise(seed,i)*.15),1,'#81918b');}}
+function background(r){const t=r.terrain||{},key=JSON.stringify([t.kind,t.seed,t.feature,t.depth,t.machineryCondition,t.equipmentPowered]);if(cache.has(key)){metrics.hits++;return cache.get(key);}metrics.builds++;const v=document.createElement('canvas');v.width=440;v.height=216;const c=v.getContext('2d'),seed=t.seed||0;
+ rect(c,0,0,440,216,'#07111c');
+ if(t.kind==='industrial'){
+  const kind=/medical/i.test(t.feature||'')?'medical':/laboratory|research/i.test(t.feature||'')?'science':/control|command/i.test(t.feature||'')?'communications':/cargo|storage/i.test(t.feature||'')?'cargo':'processing';
+  root.ICARUSRoomArt.draw(c,{id:'AST-'+seed,name:t.feature||'Observed industrial compartment',domain:'asteroid',kind,layoutKind:kind,lighting:1,equipmentPowered:!!t.equipmentPowered,equipment:{condition:t.machineryCondition??100}});
+  rect(c,384,16,56,156,'#293b46');rect(c,386,24,4,148,'#152732');for(let y=28;y<160;y+=22){rect(c,391,y,44,2,'#657376');rect(c,391,y+3,44,1,'#182d37');}rect(c,384,173,56,43,'#263943');
+  // Surface wear belongs to the old facility's visual finish, not new damage events.
+  for(let i=0;i<24;i++){const x=12+Math.floor(noise(seed,i)*360),y=32+Math.floor(noise(seed,i+60)*119);rect(c,x,y,3+Math.floor(noise(seed,i+90)*9),1,'#62716b');}
+ }else{
+  if(t.kind==='surface'){
+   for(let i=0;i<48;i++)rect(c,Math.floor(noise(seed,i)*440),Math.floor(noise(seed,i+50)*96),1,1,i%5?'#46636e':'#a5b2b2');
+   poly(c,[[0,112],[38,92],[71,104],[119,80],[167,103],[208,83],[257,101],[306,76],[357,105],[410,87],[440,112],[440,190],[0,190]],'#182c39');
+   poly(c,[[0,132],[57,111],[90,128],[150,99],[194,128],[253,106],[307,129],[361,100],[440,129],[440,195],[0,195]],'#293f49');
+  }else{
+   poly(c,[[0,15],[440,15],[440,57],[409,44],[379,76],[344,50],[309,66],[279,39],[242,63],[208,34],[165,60],[128,41],[90,69],[51,43],[0,63]],'#425560');
+   poly(c,[[0,18],[440,18],[440,34],[396,28],[370,46],[332,31],[294,43],[254,27],[217,39],[177,29],[132,44],[88,34],[43,47],[0,35]],'#71827e');
+   for(let i=0;i<9;i++){const x=i*51;poly(c,[[x,52],[x+15,46],[x+22,84+noise(seed,i)*24],[x+10,73]],'#20333f');}
+   rect(c,0,111,440,82,'#192d39');for(let y=116;y<180;y+=13){rect(c,0,y,440,2,'#344b55');for(let x=0;x<440;x+=42)rect(c,x+noise(seed,x+y)*18,y-8,1,9,'#52676d');}
+  }
+  rect(c,0,184,440,32,'#263b44');for(let y=188;y<216;y+=7){rect(c,0,y,440,1,'#435860');for(let x=0;x<440;x+=33)rect(c,x+noise(seed,x+y)*21,y+2,2+noise(seed,x-y)*9,1,'#7c8c83');}
+  for(let i=0;i<7;i++)rock(c,i*68-12,154+noise(seed,i+7)*13,38+noise(seed,i+11)*22,17+noise(seed,i+19)*14,seed+i);
+  // A clear foreground lane remains for actual crew and specimen actors.
+  rect(c,0,207,440,9,'#122631');for(let x=0;x<440;x+=31)rect(c,x,208,15,1,'#536b70');
+ }
+ if(cache.size>=32)cache.delete(cache.keys().next().value);cache.set(key,v);return v;}
+function draw(c,r,options={}){const t=r.terrain||{},pan=r.drone?.moving?(r.drone.progress||0)*24:0;c.drawImage(background(r),-pan,0);root.ICARUSForwardArt?.field(c,r);
+ rect(c,0,0,384,16,'#071b27');c.fillStyle='#b2c7bd';c.font='7px monospace';c.fillText('8847-A / '+String(t.feature||'OBSERVED FIELD LOCATION').toUpperCase().slice(0,46),8,11);
+ const id=r.drone?.id||r.cameraOwner&&('SUIT / '+r.cameraOwner)||'FIELD CAMERA';c.fillStyle='#88b8ad';c.font='6px monospace';c.fillText(id+' · '+(r.drone?.moving?'CONNECTED PASSAGE '+Math.round(r.drone.progress*100)+'%':'OBSERVED LOCATION'),8,25);
+ if(r.drone){rect(c,8,31,70,4,'#0a202b');rect(c,9,32,Math.round(68*Math.max(0,Math.min(100,r.drone.battery??0))/100),2,'#88bdab');c.fillText('BAT '+Math.round(r.drone.battery??0)+'%',84,35);}
+ c.fillStyle='#a7c3b4';c.fillText('DEPTH '+(t.depth??'UNMEASURED')+'m · '+(r.signal||'SOURCE STATE'),8,201);
+}
+root.ICARUSFieldArt={draw,cache,metrics};
 })(globalThis);
