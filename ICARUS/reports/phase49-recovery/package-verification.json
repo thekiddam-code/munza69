@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "baseline_hashes_match_original_lite": true,
+  "new_asset_dependencies_resolved": true,
+  "updated_runtime_files": 4,
+  "package_node_cases_passed": 21,
+  "package_browser_cases": 1,
+  "package_browser_failures": 0,
+  "package_browser_errors": 0,
+  "private_data_included": false,
+  "note": "Re-executed artifact checks, not additional distinct regression cases"
+}

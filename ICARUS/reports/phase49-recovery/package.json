@@ -1,0 +1,17 @@
+{
+  "source_commit": "d3251d32954e7b3b2d7eb7dd5eece5866ee50016",
+  "sha256": "cda91375c923bd04ca384872fa139d12339bc2626382b37a2fa30f9fd51edb4e",
+  "bytes": 171770,
+  "entries": [
+    "web/icarus.html",
+    "web/frontier.js",
+    "web/telemetry-packet.js",
+    "web/local-operations.js",
+    "README.md",
+    "VERIFICATION.md",
+    "manifest.json",
+    "SOURCE.json"
+  ],
+  "crc_verified": true,
+  "source_bytes_verified": true
+}

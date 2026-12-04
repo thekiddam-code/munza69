@@ -1,0 +1,29 @@
+✔ local work depends on received route survey, never hidden organism existence (6.344033ms)
+✔ exhausted or previously completed local inspections do not create repeat loops (1.553283ms)
+✔ survival, missing qualified crew and missing physical loadout defer local travel (9.856943ms)
+✔ autonomous departure waits for sourced unfinished local work (1.592823ms)
+✔ already departed saves plan a real fuel-backed return, never teleport (4.446499ms)
+✔ fuel shortage and critical ship fault leave the vessel at its actual location (1.283887ms)
+✔ captain hold and disabled autonomy are not overridden by recovery (1.14666ms)
+✔ active expedition or drone blocks a second departure (1.27248ms)
+✔ explicit course choice suppresses automatic return until autonomy is resumed (1.196435ms)
+✔ mid-return save retains exact future navigation and fuel accounting (8.808422ms)
+✔ whole UTF-8 envelope, including legacy and restricted fields, fits without source mutation (6.319185ms)
+✔ captured pixels are omitted only from the disposable wire copy and labeled reconstruction (0.6493ms)
+✔ small packets preserve the entire source DTO and do not share mutable nested objects (0.239722ms)
+✔ recent reports and relationship provenance remain when duplicated history is reduced (0.364791ms)
+✔ minimum oversized core packet is rejected locally with clear non-destructive preview error (1.033059ms)
+✔ recent captured image survives by reducing duplicated history first when the budget permits (0.316858ms)
+✔ reduce redundant state frames before dropping the last feasible captured image (1.304989ms)
+✔ oversized historical paragraphs may be deferred without removing live crew or archive identities (32.650817ms)
+✔ engineering and biological history previews are bounded without changing live data or archives (3.634664ms)
+✔ last-resort history deferral keeps current status and cannot inflate the saved source (3.258636ms)
+✔ restricted historical reports and mirrored legacy previews are bounded without leaking private records (4.290694ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 246.182859
