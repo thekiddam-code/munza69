@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "tests_run": 1,
+  "passed_cases": [
+    "test_observation_remote_array_lighting_and_legacy_budget (test_observation_remote.ObservationRemote.test_observation_remote_array_lighting_and_legacy_budget)"
+  ],
+  "failures": [],
+  "errors": [],
+  "skipped": []
+}

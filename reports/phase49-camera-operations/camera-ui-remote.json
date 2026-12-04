@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "tests_run": 1,
+  "passed_cases": [
+    "test_wall_paired_remote_banks_mission_status_stale_and_no_second_world (__main__.CameraRemote.test_wall_paired_remote_banks_mission_status_stale_and_no_second_world)"
+  ],
+  "failures": [],
+  "errors": [],
+  "skipped": []
+}

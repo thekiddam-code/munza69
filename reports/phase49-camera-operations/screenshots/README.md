@@ -1,0 +1,1 @@
+Actual running procedural renderer in isolated technical fixtures. Asteroid shows a physically dispatched expedition at Landing Shelf; derelict shows the existing installed WY-01 docking camera rendered with shared room art. These are not screenshots of the private supplied voyage, real physical footage, or fabricated discoveries.
