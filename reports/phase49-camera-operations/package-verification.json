@@ -1,0 +1,14 @@
+{
+  "source_commit": "69d14f18da5dee083da47d586dceee45c7e17f9f",
+  "patch_sha256": "0daa4a24d165110dbd88facaabd1f547c3f43ef4da91e64e883505f64b974979",
+  "baseline_sha256": "53325bc8ac5e62e9cb06d45806793546cae07f313d14d96228792c07fbce84bb",
+  "patched_runtime_files": 175,
+  "changed_web_files": 21,
+  "original_runtime_hashes_verified": true,
+  "all_assembled_runtime_files_equal_committed_source": true,
+  "before_hashes_match": true,
+  "source_manifest_hashes_and_crc_verified": true,
+  "html_script_dependencies_present": true,
+  "private_data_packaged": false,
+  "soundboard_server_config_driver_changes": false
+}
