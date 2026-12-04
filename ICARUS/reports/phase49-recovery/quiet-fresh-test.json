@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "tests_run": 1,
+  "passed_cases": [
+    "test_recovery_fresh_seed10101_does_not_abandon_local_biology (__main__.FreshRecovery.test_recovery_fresh_seed10101_does_not_abandon_local_biology)"
+  ],
+  "failures": [],
+  "errors": [],
+  "skipped": []
+}

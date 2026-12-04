@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "tests_run": 1,
+  "passed_cases": [
+    "test_recovery_supplied_voyage_history_telemetry_physical_return_and_reload (__main__.ExistingRecovery.test_recovery_supplied_voyage_history_telemetry_physical_return_and_reload)"
+  ],
+  "failures": [],
+  "errors": [],
+  "skipped": []
+}
