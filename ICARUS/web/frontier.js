@@ -79,18 +79,24 @@ function tick(s,env){const f=init(s,env);if(f.lastTick===s.tick)return;f.lastTic
  if(s.navigation.phase==='drift'&&!s.navigation.hold&&s.navigation.target&&(s.equipment.C08?.condition||0)>=45&&s.power>=40){env.navigation.plan(s,s.navigation.target,navEnv);return;}
  if(!f.enabled||s.navigation.phase!=='orbit'||s.navigation.hold||!s.crew.length)return;
  if(Object.values(s.remoteCore.missions).some(Boolean))return;
- if(s.navigation.current==='HOME'&&(!env.homeComplete||!env.homeComplete()))return;
+ if(s.navigation.current==='HOME'&&(!env.homeComplete||!env.homeComplete())){const local=env.localObjective?.();if(local)s.navigation.lastDecision={at:s.tick,reason:'Hold for local investigation: '+local.reason};return;}
  if(s.tick-f.lastPlan<60)return;f.lastPlan=s.tick;if(env.operations?.criticalShip(s)){s.navigation.lastDecision={at:s.tick,reason:'Hold: measured critical ship fault; available engineers retained aboard'};return;}
  if(s.equipment.B01?.condition>=40&&s.power>=40){const d=env.universe.find(s,s.navigation.current);env.universe.scan(s,d.x,d.y);}
- const options=opportunities(s,env);if(options.length&&begin(s,options[0],env))return;
+ const options=opportunities(s,env),local=env.localObjective?.();
+ // Old saves can already be away when a new sourced local objective becomes available.
+ // Return through the existing fuel/drive/mission guards, never relocate the ship.
+ if(local&&s.navigation.current!=='HOME'&&!s.navigation.localReturnSuppressed&&!s.navigation.lastDecision?.operatorDirected&&s.economy.mode!=='survival'&&!options.some(o=>o.resource)){
+  const result=env.navigation.plan(s,'HOME',navEnv);if(result.ok)s.navigation.lastDecision.reason='Return to the asteroid operating site: '+local.reason;return;
+ }
+ if(options.length&&begin(s,options[0],env))return;
  if(options.some(o=>o.resource))return; // a real reserve deficit takes precedence over more science travel
  if(options.length&&s.tick-(s.navigation.leg?.start||0)<2880)return; // allow actual staffing recovery, not an eternal blockade
  if(s.economy.mode==='survival'){s.navigation.lastDecision={at:s.tick,reason:'Hold: ship survival priorities'};return;}
  const target=env.navigation.choose(s,env);if(target)env.navigation.plan(s,target.id,navEnv);
 }
 function command(s,action,id,env){init(s,env);if(action==='hold'){s.navigation.hold=true;emit(s,env,'captain_hold',env.operatorDirected?'SOL directive: hold at the current or next arrival orbit.':'Captain ordered hold at the current or next arrival orbit.');return {ok:true};}
- if(action==='resume'){s.navigation.hold=false;s.frontier.enabled=true;return {ok:true};}
- if(action==='course')return env.navigation.plan(s,id,{...env,emit:(k,m,d)=>emit(s,env,k,m,d)},true);
+ if(action==='resume'){s.navigation.hold=false;s.navigation.localReturnSuppressed=false;if(s.navigation.lastDecision)s.navigation.lastDecision.operatorDirected=false;s.frontier.enabled=true;return {ok:true};}
+ if(action==='course'){const result=env.navigation.plan(s,id,{...env,emit:(k,m,d)=>emit(s,env,k,m,d)},true);if(result.ok)s.navigation.localReturnSuppressed=id!=='HOME';return result;}
  if(action==='recall'){const m=s.remoteCore.missions.frontier;if(m){if(m.stranded)return {ok:false,reason:'Stranded transport requires feasible rescue or repair'};m.failed=true;if(m.phase==='boarding'){m.stagingCancelled=true;finish(s,s.frontier.jobs.find(j=>j.id===s.frontier.active),m,env);}else{m.phase='returning';m.progress=0;}return {ok:true};}return {ok:false,reason:'No frontier expedition'};}
  return {ok:false,reason:'Unknown navigation command'};
 }
