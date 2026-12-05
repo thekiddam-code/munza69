@@ -4,9 +4,9 @@ Linux Chromium and the existing simulation, durable storage and paired HTTP serv
 
 | Executed source suite | Result |
 |---|---:|
-| Node: new seeded lifecycle/capacity/conservation/schema plus existing team, freight, drone, patrol, camp, camera, recording, telemetry, ecology, knowledge, navigation and field controllers | 178 passed |
+| Node: new seeded lifecycle/capacity/conservation/schema plus existing team, freight, drone, patrol, camp, camera, recording, telemetry, ecology, knowledge, navigation and field controllers | 179 passed |
 | Python bridge authority and sound-library regression units | 8 + 19 passed |
-| Real local browser: parallel physical teams/weekly transition, bootstrap/restart, paid engineer route/test, actual seeded source rendering, collar interruption and quiet seven-day campaign | 6 passed; five affected cases rerun after final refinements |
+| Real local browser: parallel physical teams/weekly transition, bootstrap/restart, paid engineer route/test, actual seeded source rendering, collar/receiver interruption and quiet seven-day campaign | 7 passed; six affected cases rerun after final refinements |
 | Paired remote: received diagnostics, no second kernel, typed command/dedup/rejection and stale presentation | 1 passed |
 | Existing three-bank camera wall, preferences and mission indicators | 3 passed |
 | Existing physical field camp, privacy/recall/recovery and weekly continuity | 4 passed |
@@ -17,7 +17,7 @@ Reports live in `reports/derelict-reactivation/`. Failed diagnostic attempts wer
 
 ## Demonstrated outcomes
 
-Two distinct teams physically reached asteroid and derelict concurrently using the one shuttle and docked collar. Independent return left the other mission active. Real Monday transition added8 ticks over two real minutes at the existing4× rate, preserved both active manifests and increased paid WY energy without resetting the world. Save/reload comparisons were exact. Collar failure stopped real transit progress; restoring actual doors resumed it.
+Two distinct teams physically reached asteroid and derelict concurrently using the one shuttle and docked collar. Independent return left the other mission active. Real Monday transition added8 ticks over two real minutes at the existing4× rate, preserved both active manifests and increased paid WY energy without resetting the world. Save/reload comparisons were exact. Collar failure stopped real transit progress; restoring actual doors resumed it. Receiver circuit loss withheld views/reports while physical docking power continued; restoring communications resumed received observations. C02 electrical loss stopped the coupling and its gateway.
 
 Seed2 exposed a real auxiliary distribution fault after powered bootstrap. An engineer/scientist team obtained paid supplies, staged through C02, reached Auxiliary Power12 through accessible neighboring rooms, consumed repair stock and completed a powered test. Affected surviving feeds returned; damaged camera13 remained unavailable. No repair footage was invented.
 
@@ -27,9 +27,9 @@ In a real whole-engine quiet fixture, travel was held and autonomous crew missio
 
 ## Supplied-voyage compatibility
 
-The original private ZIP was read without modification and imported through the real complete-backup UI. All44120 original source-history records survived exactly; import held44121 records including its own legitimate new audit record, and continued history reached47138. Original crew, navigation, asteroid exploration, drone and field-recording domains matched before advancement. All20 crew remained after7071 actual simulated minutes (about4.91 days), with a real local specimen collection/care and empty audits. Exact restart and a390px paired read-only terminal passed. Largest measured publish was109791 bytes, below the unchanged110000 limit; zero publish failures. No incidents, resources or organisms were injected in this replay. Only anonymous counts are published; the input, raw world, history, private images and packets are excluded.
+The original private ZIP was read without modification and imported through the real complete-backup UI. All44120 original source-history records survived exactly; import held44121 records including its own legitimate new audit record, and continued history reached47207. Original crew, navigation, asteroid and derelict exploration, drone and field-recording domains matched before advancement. All20 crew remained after7054 actual simulated minutes (about4.90 days), with two real local specimen collections and care and empty audits. Exact restart and a390px paired read-only terminal passed. Largest measured publish was109791 bytes, below the unchanged110000 limit; zero publish failures. No incidents, resources or organisms were injected in this replay. Legacy registration and absence of retroactively added derelict inhabitants were explicitly verified. Only anonymous counts are published; the input, raw world, history, private images and packets are excluded.
 
-The replay harness groups work in nominal daily batches, but initial writer/backup guards can defer some steps. The reported7071-minute duration is measured from actual tick difference, not mislabeled five complete days.
+The replay harness groups work in nominal daily batches, but initial writer/backup guards can defer some steps. The reported7054-minute duration is measured from actual tick difference, not mislabeled five complete days.
 
 ## Security and packaging review
 
