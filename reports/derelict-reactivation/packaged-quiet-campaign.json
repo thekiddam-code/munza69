@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "tests_run": 1,
+  "passed_cases": [
+    "test_wy_seven_day_quiet_whole_engine_coupling_and_weekly_persistence (__main__.DerelictIntegration.test_wy_seven_day_quiet_whole_engine_coupling_and_weekly_persistence)"
+  ],
+  "failures": [],
+  "errors": []
+}

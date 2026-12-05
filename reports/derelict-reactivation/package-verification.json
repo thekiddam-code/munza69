@@ -1,0 +1,16 @@
+{
+  "source_commit": "8a8454787549adc9359714cafee2fa59835f878d",
+  "patch_sha256": "bbfec4d991a5b733f08ce419102ab78be8b486c1617190886d2f15da8f48f561",
+  "baseline_sha256": "53325bc8ac5e62e9cb06d45806793546cae07f313d14d96228792c07fbce84bb",
+  "patched_runtime_files": 180,
+  "changed_runtime_files": 33,
+  "changed_web_files": 32,
+  "original_runtime_hashes_verified": true,
+  "all_assembled_runtime_files_equal_committed_source": true,
+  "before_hashes_match": true,
+  "source_manifest_hashes_and_crc_verified": true,
+  "html_script_dependencies_present": true,
+  "private_data_packaged": false,
+  "server_change": "Exact maintenance-command allowlist; existing cumulative patrol compatibility bridge retained",
+  "soundboard_audio_config_driver_changes": false
+}

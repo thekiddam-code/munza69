@@ -1,0 +1,12 @@
+{
+  "source_commit": "8a8454787549adc9359714cafee2fa59835f878d",
+  "sha256": "bbfec4d991a5b733f08ce419102ab78be8b486c1617190886d2f15da8f48f561",
+  "bytes": 297602,
+  "entries": 39,
+  "reproducible_rebuild": true,
+  "server_delta_from_patrol": "One exact maintenance-command allowlist entry",
+  "new_executable_installer_driver_or_shell_script": false,
+  "tests_reports_private_backups_or_recordings_in_zip": false,
+  "new_external_network_destination": false,
+  "antivirus_scan": "Unavailable; source review and checksum do not certify antivirus status"
+}

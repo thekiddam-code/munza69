@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "tests_run": 1,
+  "passed_cases": [
+    "test_wy_paired_diagnostics_stale_no_remote_kernel_and_strict_command (__main__.DerelictRemote.test_wy_paired_diagnostics_stale_no_remote_kernel_and_strict_command)"
+  ],
+  "failures": [],
+  "errors": []
+}
