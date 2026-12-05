@@ -13,7 +13,7 @@ function rover(c,x,y,w=124,h=62,light=1,condition=100){c.save();c.translate(x,y)
  R(9,44,110,3,'#182d38');R(16,43,9,2,'#baa260');R(45,35,6,3,'#776750');R(65,26,2,11,'#334d57');if(condition<70){R(39,22,10,2,'#253d43');R(34,30,6,2,'#293940');}c.fillStyle='#d4d0b6';c.font='6px monospace';c.fillText('FOC-01',17,35);c.restore();}
 
 function field(c,r){const f=r.forward;if(!f)return;const R=(x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h);};rover(c,14,132,82,41,r.lighting,f.vehicle.condition);if(!f.camp)return;
- for(const [i,q] of f.camp.objects.filter(q=>['medicalTent','sleepingTents'].includes(q.kind)).entries()){const x=126+i*69;c.fillStyle=q.kind==='medicalTent'?'#7d8982':'#707769';c.beginPath();c.moveTo(x,175);c.lineTo(x+27,137);c.lineTo(x+55,175);c.closePath();c.fill();R(x+22,153,13,22,'#293a3d');if(q.kind==='medicalTent'){R(x+5,163,9,3,'#b4c5b5');R(x+8,160,3,9,'#b4c5b5');}}
+ for(const [i,q] of f.camp.objects.filter(q=>['medicalTent','sleepingTents'].includes(q.kind)).entries()){const x=126+i*69;c.fillStyle=q.kind==='medicalTent'?'#7d8982':'#707769';c.beginPath();c.moveTo(x,175);c.lineTo(x+27,137);c.lineTo(x+55,175);c.closePath();c.fill();R(x+22,153,13,22,'#293a3d');if(q.kind==='medicalTent'){R(x+5,163,9,3,'#b4c5b5');R(x+8,160,3,9,'#b4c5b5');}const count=f.camp.occupants.filter(a=>a.facility===q.id&&a.stage==='service').length;R(x+19,149,19,3,count?'#bdad71':'#516b6c');c.fillStyle='#c4d2bb';c.font='6px monospace';c.fillText('IN '+count,x+18,190);}
  if(f.powered){R(104,123,2,57,'#8b9891');R(96,122,17,4,'#d7d1a0');}c.fillStyle='#b8c9ae';c.fillText(f.camp.stage==='deployed'?'CAMP / EXTERIOR ONLY':f.camp.stage.toUpperCase(),10,112);}
 root.ICARUSForwardArt={draw,field,rover};
 })(globalThis);
