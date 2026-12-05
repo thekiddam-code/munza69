@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "tests_run": 4,
+  "passed_cases": [
+    "test_camp_authorized_recall_exits_active_shelter_before_departure (__main__.LivingCamp.test_camp_authorized_recall_exits_active_shelter_before_departure)",
+    "test_camp_physical_deployment_service_privacy_restart_report_and_recovery (__main__.LivingCamp.test_camp_physical_deployment_service_privacy_restart_report_and_recovery)",
+    "test_camp_seven_simulated_days_keep_empty_camp_quiet_and_battery_finite (__main__.LivingCamp.test_camp_seven_simulated_days_keep_empty_camp_quiet_and_battery_finite)",
+    "test_camp_week_boundary_preserves_actual_shelter_progress (__main__.LivingCamp.test_camp_week_boundary_preserves_actual_shelter_progress)"
+  ],
+  "failures": [],
+  "errors": []
+}

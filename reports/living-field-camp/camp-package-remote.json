@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "tests_run": 1,
+  "passed_cases": [
+    "test_camp_paired_terminal_receives_real_report_without_world_or_private_pixels (__main__.CampRemote.test_camp_paired_terminal_receives_real_report_without_world_or_private_pixels)"
+  ],
+  "failures": [],
+  "errors": []
+}
