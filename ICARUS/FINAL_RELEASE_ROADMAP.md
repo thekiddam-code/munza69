@@ -112,3 +112,8 @@ Implemented and automated-verified: original shared pixel-camera renderer, actua
 ## Phase 4.2B refinement toward the final design
 
 Implemented: connected authoritative ship transit/cameras, individual source-based routine/social depth, autonomous scoped relationships/private-time state, and persistent acceleration. The classified foundation is intentionally bounded/local; no new universe. Verification is enumerated in PHASE42B_VALIDATION.md; an emulated or seeded mechanics result is not a physical/organic claim. Still partial: dedicated relationship/creature/pose art, furniture/crowd routing, complete cabin medical recovery, remote classified roles and human/device accessibility/visual polish. Final-release readiness remains open; tests alone do not establish anthology quality or a finished game.
+
+
+## Living Field Camp
+
+Implemented: bounded needs-based visiting-team stopovers, persistent occupancy/progress, finite ration/power use, qualified inspections/minor repairs, lookout rotation, physical recall exit, source-backed exterior activity and private shelters. Verification is in LIVING_FIELD_CAMP_VALIDATION.md. This deepens the existing camp and ordinary crew life, without universe expansion. Refinement: local movement/art and balance need sustained human review. Deferred: overnight/medical services, independent relief/resupply and camp drone servicing. Not verified: physical Windows/Samsung/native/TV/AV readiness. Final-release completeness is not inferred from automated checks.

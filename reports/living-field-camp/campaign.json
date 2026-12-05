@@ -1,0 +1,46 @@
+{
+  "scope": "Actual isolated physical freight deployment, autonomous service choices, restart and recovery; no mission outcomes or camp occupants injected",
+  "tick": 448,
+  "service_history": [
+    {
+      "at": 173,
+      "person": "Jules Mercer",
+      "missionId": "M-0001",
+      "facility": "CAMP-sleepingTents-1",
+      "service": "rest",
+      "outcome": "completed",
+      "cost": {
+        "food": 0.1,
+        "water": 0.2
+      },
+      "repairSpares": 0,
+      "powerUsed": 0.16
+    },
+    {
+      "at": 185,
+      "person": "Priya Shah",
+      "missionId": "M-0001",
+      "facility": "CAMP-sleepingTents-1",
+      "service": "rest",
+      "outcome": "completed",
+      "cost": {
+        "food": 0.1,
+        "water": 0.2
+      },
+      "repairSpares": 0,
+      "powerUsed": 0.16
+    }
+  ],
+  "remaining_stock": {
+    "food": 11.8,
+    "water": 23.6,
+    "oxygen": 40,
+    "medical": 4,
+    "spares": 4
+  },
+  "crew": 20,
+  "equipment_recovered_exactly": true,
+  "mid_service_reload_exact": true,
+  "resource_audit": [],
+  "expedition_audit": []
+}

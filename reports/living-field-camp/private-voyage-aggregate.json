@@ -1,0 +1,135 @@
+{
+  "scope": "User-supplied voyage imported into disposable real browser/server; no events, resources or organisms injected",
+  "input_unchanged": true,
+  "original_history_count": 44120,
+  "history_preserved_before_and_after": true,
+  "history_after_import": 44121,
+  "history_after_advance": 47614,
+  "crew_preserved": true,
+  "exact_save_reload": true,
+  "remote_read_only": true,
+  "telemetry_publish_max_bytes": 109672,
+  "telemetry_publish_failures": [],
+  "checkpoints": [
+    {
+      "tick": 123204,
+      "arrivals": 1,
+      "location": "HOME",
+      "phase": "orbit",
+      "crew": 20,
+      "fuelUsed": 3.7797779994477634,
+      "biology": {
+        "observed": 1,
+        "collected": 0,
+        "escapes": 0,
+        "care": 0,
+        "repairs": 0,
+        "recaptured": 0,
+        "injuries": 0,
+        "deaths": 0
+      },
+      "occupied": 0,
+      "audits": []
+    },
+    {
+      "tick": 124644,
+      "arrivals": 1,
+      "location": "HOME",
+      "phase": "orbit",
+      "crew": 20,
+      "fuelUsed": 3.7797779994477634,
+      "biology": {
+        "observed": 1,
+        "collected": 0,
+        "escapes": 0,
+        "care": 0,
+        "repairs": 0,
+        "recaptured": 0,
+        "injuries": 0,
+        "deaths": 0
+      },
+      "occupied": 0,
+      "audits": []
+    },
+    {
+      "tick": 126084,
+      "arrivals": 1,
+      "location": "HOME",
+      "phase": "orbit",
+      "crew": 20,
+      "fuelUsed": 3.7797779994477634,
+      "biology": {
+        "observed": 1,
+        "collected": 0,
+        "escapes": 0,
+        "care": 0,
+        "repairs": 0,
+        "recaptured": 0,
+        "injuries": 0,
+        "deaths": 0
+      },
+      "occupied": 0,
+      "audits": []
+    },
+    {
+      "tick": 127524,
+      "arrivals": 1,
+      "location": "HOME",
+      "phase": "orbit",
+      "crew": 20,
+      "fuelUsed": 3.7797779994477634,
+      "biology": {
+        "observed": 1,
+        "collected": 0,
+        "escapes": 0,
+        "care": 0,
+        "repairs": 0,
+        "recaptured": 0,
+        "injuries": 0,
+        "deaths": 0
+      },
+      "occupied": 0,
+      "audits": []
+    },
+    {
+      "tick": 128964,
+      "arrivals": 1,
+      "location": "HOME",
+      "phase": "orbit",
+      "crew": 20,
+      "fuelUsed": 3.7797779994477634,
+      "biology": {
+        "observed": 1,
+        "collected": 0,
+        "escapes": 0,
+        "care": 0,
+        "repairs": 0,
+        "recaptured": 0,
+        "injuries": 0,
+        "deaths": 0
+      },
+      "occupied": 0,
+      "audits": []
+    },
+    {
+      "tick": 130404,
+      "arrivals": 1,
+      "location": "HOME",
+      "phase": "orbit",
+      "crew": 20,
+      "fuelUsed": 3.7797779994477634,
+      "biology": {
+        "observed": 6,
+        "collected": 1,
+        "escapes": 0,
+        "care": 1,
+        "repairs": 0,
+        "recaptured": 0,
+        "injuries": 0,
+        "deaths": 0
+      },
+      "occupied": 1,
+      "audits": []
+    }
+  ]
+}

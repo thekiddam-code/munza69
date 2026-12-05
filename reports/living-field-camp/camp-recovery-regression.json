@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "tests_run": 1,
+  "passed_cases": [
+    "test_deployment_recovery_packing_real_return_and_no_repeat_loop (__main__.DeploymentIntegration.test_deployment_recovery_packing_real_return_and_no_repeat_loop)"
+  ],
+  "failures": [],
+  "errors": []
+}

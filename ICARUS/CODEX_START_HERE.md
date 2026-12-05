@@ -1,3 +1,7 @@
+# Current handoff: Living Field Camp
+
+Use codex/living-field-camp. Read LIVING_FIELD_CAMP_PLAN.md, LIVING_FIELD_CAMP_ARCHITECTURE.md, LIVING_FIELD_CAMP_README.md and LIVING_FIELD_CAMP_VALIDATION.md. Extend existing ExpeditionOps only; camp occupants are real visiting crew, services consume finite original stock/power, recall exits physically and shelters are private in suit AND drone projections. Preserve camera/recovery updates, voyage, clocks, authority and audio. New occupied-camp saves are incompatible with the older empty-occupancy validator: rollback uses an isolated pre-update backup, never stripping records. Medical/overnight/relief/resupply/field drone charging remain deferred. No hardware/AV certification. Older handoffs are historical.
+
 # Current handoff: Phase 4.9 Camera Operations
 
 Use codex/phase49-camera-operations. Read CAMERA_OPERATIONS_ARCHITECTURE.md, CAMERA_OPERATIONS_README.md and CAMERA_OPERATIONS_VALIDATION.md. This is a cumulative web-only observability update over voyage recovery. Preserve three source-backed camera banks, separate UI preferences, two manifest/reported-sortie mission lights, privacy/link gates and bounded actual event capture. No new world scheduler, cameras, clock or audio/server changes. Never publish private voyage inputs/artifacts. Physical device/Windows/native/TV/AV tests remain unverified. Earlier handoffs are historical.

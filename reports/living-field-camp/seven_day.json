@@ -1,0 +1,13 @@
+{
+  "scope": "Seven simulated days after a real isolated deployment, with captain hold/expedition autonomy off; idle camp does not manufacture workers or services",
+  "tick_start": 240,
+  "tick_end": 10320,
+  "battery_start": 99.28000000000043,
+  "battery_end": 48.88000000002478,
+  "crew_start": 20,
+  "crew_end": 20,
+  "camp_history_unchanged": true,
+  "occupants": [],
+  "resource_audit": [],
+  "expedition_audit": []
+}

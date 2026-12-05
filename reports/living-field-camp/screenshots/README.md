@@ -1,0 +1,1 @@
+Actual procedural renderer in an isolated technical deployment campaign. Approach shows actual service navigation; exterior occupied shows the real tent-entry count while the sheltered person is withheld. Not private user-world screenshots or physical footage.
