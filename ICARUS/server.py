@@ -398,7 +398,11 @@ class Handler(http.server.SimpleHTTPRequestHandler):
      if data.get('legacyCompanionFromTelemetry') is True:
       primary=data.get('telemetry')
       if not isinstance(legacy,dict) or not isinstance(primary,dict) or not isinstance(primary.get('companion'),dict):raise BridgeError(400,'Invalid ordinary companion mirror')
-      legacy={**legacy,'companion':primary['companion']}
+      legacy={**legacy,'companion':{**primary['companion']}}
+      for keep in (3,1,0):
+       if len(json.dumps(legacy))<=14000:break
+       if isinstance(legacy['companion'].get('activity'),list):legacy['companion']['activity']=legacy['companion']['activity'][:keep]
+       if isinstance(legacy.get('events'),list):legacy['events']=legacy['events'][:keep]
      result=BRIDGE_SERVICE.publish(owner,generation,data.get('telemetry'),data.get('acks',[]),classified=data.get('classified'))
      # Legacy installed Android response stays the same; extra protocol-2 fields are opt-in.
      if isinstance(legacy,dict) and len(json.dumps(legacy))<=14000:
