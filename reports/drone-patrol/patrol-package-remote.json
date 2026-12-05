@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "tests_run": 2,
+  "passed_cases": [
+    "test_patrol_large_legacy_mirror_keeps_live_crew_and_primary_history (__main__.PatrolRemote.test_patrol_large_legacy_mirror_keeps_live_crew_and_primary_history)",
+    "test_patrol_remote_typed_policy_dedup_stale_and_no_second_kernel (__main__.PatrolRemote.test_patrol_remote_typed_policy_dedup_stale_and_no_second_kernel)"
+  ],
+  "failures": [],
+  "errors": []
+}

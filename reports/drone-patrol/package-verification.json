@@ -1,0 +1,16 @@
+{
+  "source_commit": "08822d6e87372d8405e0769057642d47e28ea1ef",
+  "patch_sha256": "9629bfe4ec85c9e09a827fa06d0c2028da2d6715993ca208aa423e54111cbacf",
+  "baseline_sha256": "53325bc8ac5e62e9cb06d45806793546cae07f313d14d96228792c07fbce84bb",
+  "patched_runtime_files": 177,
+  "changed_web_files": 26,
+  "original_runtime_hashes_verified": true,
+  "all_assembled_runtime_files_equal_committed_source": true,
+  "before_hashes_match": true,
+  "source_manifest_hashes_and_crc_verified": true,
+  "html_script_dependencies_present": true,
+  "private_data_packaged": false,
+  "changed_runtime_files": 27,
+  "server_changes": "Exact patrol command allowlist and ordinary companion mirror/legacy preview handling",
+  "soundboard_config_driver_changes": false
+}
