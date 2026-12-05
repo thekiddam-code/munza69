@@ -10,27 +10,28 @@ function migrate(s){
 }
 function names(m){return m.members||[m.crew];}
 function select(s,job,candidates,life,preferred){
- const count=Math.max(2,Math.min(4,job.teamSize||2)),chosen=[],roles=job.type==='resource'?['Engineer','Scientist']:job.location==='derelict'?['Scientist','Security']:['Scientist','Engineer'];
+ const count=Math.max(2,Math.min(4,job.teamSize||2)),chosen=[],roles=['resource','derelict-repair'].includes(job.type)?['Engineer','Scientist']:job.location==='derelict'?['Scientist','Security']:['Scientist','Engineer'];
  const score=p=>(p.vitals?.health??100)+(p.vitals?.morale??60)*.2-(p.vitals?.fatigue??0)-p.stress*.3+(p.vitals?.missions||0)*2+((p.career?.confidence||0)-(p.career?.caution||0))*2+chosen.reduce((n,q)=>n+(p.relationships?.[q.name]||0),0);
- const canSpare=p=>!['Medic','Engineer'].includes(p.job)||s.crew.filter(q=>q.job===p.job&&!q.expeditionAway&&!chosen.includes(q)&&life.ready(q)).length>1;
+ const canSpare=p=>!['Medic','Engineer'].includes(p.job)||s.crew.filter(q=>q.job===p.job&&!q.expeditionAway&&!q.expeditionId&&!chosen.includes(q)&&life.ready(q)).length>1;
  const eligible=candidates.filter(p=>life.ready(p)&&(p.hunger??0)<75&&!p.bioAssignment&&!p.forwardAssignment&&!p.droneAssignment&&!p.systemAssignment&&!p.maintenanceRoom&&!p.expeditionAway&&!p.expeditionId&&!p.responseAssignment&&!p.emergencyId&&!p.researchAssignment&&!p.rescuePatient&&!p.rescueMedic);
  if(preferred){const p=eligible.find(p=>p.name===preferred);if(p&&canSpare(p))chosen.push(p);}
  for(const role of roles){if(chosen.some(p=>p.job===role))continue;const list=eligible.filter(p=>!chosen.includes(p)&&p.job===role&&canSpare(p)).sort((a,b)=>score(b)-score(a)||a.name.localeCompare(b.name));if(chosen.length<count&&list.length)chosen.push(list[0]);}
  for(const p of eligible.sort((a,b)=>score(b)-score(a)||a.name.localeCompare(b.name)))if(chosen.length<count&&!chosen.includes(p)){
   // Never remove the last available clinical or engineering specialist from the ship.
-  if(['Medic','Engineer'].includes(p.job)&&s.crew.filter(q=>q.job===p.job&&!q.expeditionAway&&!chosen.includes(q)).length<=1)continue;chosen.push(p);
+  if(['Medic','Engineer'].includes(p.job)&&s.crew.filter(q=>q.job===p.job&&!q.expeditionAway&&!q.expeditionId&&!chosen.includes(q)).length<=1)continue;chosen.push(p);
  }
  return chosen.length===count?chosen:[];
 }
 function stage(p){p.interaction=null;p.activityKind=null;p.neededSupply=null;p.workRoom=null;p.waitLogged=false;}
 function launch(s,job,members,economy){
- const e=economy.init(s);if(s.emergencyOps?.transport?.reservation)return {allowed:false,reason:'shared transport reserved for physical freight operation'};if(job.location!=='derelict'&&s.emergencyOps&&(s.emergencyOps.transport.unrecovered||s.emergencyOps.transport.condition<65))return {allowed:false,reason:'primary transport unavailable'};s.teamLog=s.teamLog||{suits:6,lostSuits:0,launches:0,decisions:[]};
+ const capacity=root.ICARUSMissionCapacity.guard(s,job.location,members);if(!capacity.ok)return {allowed:false,reason:capacity.reason};const collar=capacity.transfer==='collar',launchCost=collar?2:8;
+ const e=economy.init(s);if(!collar&&s.emergencyOps?.transport?.reservation)return {allowed:false,reason:'shared transport reserved for physical freight operation'};if(!collar&&s.emergencyOps&&(s.emergencyOps.transport.unrecovered||s.emergencyOps.transport.condition<65))return {allowed:false,reason:'primary transport unavailable'};s.teamLog=s.teamLog||{suits:6,lostSuits:0,launches:0,decisions:[]};
  if(!e.allowLaunch&&e.allowLaunch!==undefined)return {allowed:false,reason:'ship resource priority'};
  const need={food:members.length*.6,water:members.length*2,oxygen:members.length*1.2};
- const loadout=job.loadout||{},totals=(economy.available||economy.totals)(s);if(Object.entries(loadout).some(([k,n])=>totals[k]<n))return {allowed:false,reason:'objective-specific field equipment'};if(s.teamLog.suits<members.length||totals.energy<8||Object.entries(need).some(([k,n])=>totals[k]<n))return {allowed:false,reason:'expedition equipment or supplies'};
- const m={members:members.map(p=>p.name),crew:members[0].name,cargo:{},suits:members.length,conditions:{},decisions:[],launched:s.tick,lastTick:-1};
+ const loadout=job.loadout||{},totals=(economy.available||economy.totals)(s);if(Object.entries(loadout).some(([k,n])=>totals[k]<n))return {allowed:false,reason:'objective-specific field equipment'};if(s.teamLog.suits<members.length||totals.energy<launchCost||Object.entries(need).some(([k,n])=>totals[k]<n))return {allowed:false,reason:'expedition equipment or supplies'};
+ const m={transfer:capacity.transfer,members:members.map(p=>p.name),crew:members[0].name,cargo:{},suits:members.length,conditions:{},decisions:[],launched:s.tick,lastTick:-1};
  for(const [k,n] of Object.entries(need))economy.moveToCargo(s,m.cargo,k,n);
- economy.consume(s,'energy',8,'shuttle launch '+job.id);for(const [k,n] of Object.entries(loadout))economy.moveToCargo(s,m.cargo,k,n);s.teamLog.suits-=members.length;s.teamLog.launches++;
+ economy.consume(s,'energy',launchCost,(collar?'docking collar preparation ':'shuttle launch ')+job.id);for(const [k,n] of Object.entries(loadout))economy.moveToCargo(s,m.cargo,k,n);s.teamLog.suits-=members.length;s.teamLog.launches++;
  for(const p of members)stage(p);
  m.averageExperience=members.reduce((n,p)=>n+(p.vitals?.missions||0),0)/members.length;
  const relationship=members[0].relationships?.[members[1].name]||0;
@@ -61,8 +62,8 @@ function returned(s,m,job,env){
  if(m.returnedAt!==undefined)return;m.returnedAt=s.tick;s.remoteCore.director.crewReadyAt=s.remoteCore.director.crewReadyAt||{};
  env.economy.returnCargo(s,m);s.teamLog=s.teamLog||{suits:0,lostSuits:0,launches:0,decisions:[]};s.teamLog.suits+=m.suits||0;m.suits=0;
  const returns=[];
- for(const name of names(m)){const p=s.crew.find(p=>p.name===name);if(!p)continue;p.expeditionAway=false;p.room=m.returnRoom||(m.transfer==='collar'?'C02':'C01');p.route=[];p.taskMinutes=20;p.task='Returned with expedition team';p.vitals.missions++;p.energy=Math.max(0,p.energy-5);returns.push({...m.conditions?.[name],name,health:p.vitals.health});if(job)s.remoteCore.director.crewReadyAt[name]=s.tick+180;}
+ for(const name of names(m)){const p=s.crew.find(p=>p.name===name);if(!p)continue;p.expeditionAway=false;delete p.fieldPosition;delete p.fieldMotion;p.room=m.returnRoom||(m.transfer==='collar'?'C02':'C01');p.route=[];p.taskMinutes=20;p.task='Returned with expedition team';p.vitals.missions++;p.energy=Math.max(0,p.energy-5);returns.push({...m.conditions?.[name],name,health:p.vitals.health});if(job)s.remoteCore.director.crewReadyAt[name]=s.tick+180;}
  if(job){job.members=[...names(m)];job.teamDebrief={members:returns,decisions:m.decisions||[],rescue:m.rescue||null,casualties:m.casualties||[],cargoReturned:true};}
 }
-const api={migrate,names,select,stage,launch,field,returned};if(typeof module==='object'&&module.exports)module.exports=api;else root.ICARUSTeams=api;
+const api={migrate,names,select,stage,launch,field,returned};if(typeof module==='object'&&module.exports){root.ICARUSMissionCapacity=require('./mission-capacity');module.exports=api;}else root.ICARUSTeams=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

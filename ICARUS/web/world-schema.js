@@ -11,6 +11,7 @@ function valid(s,requireModern=false,requireAnthology=false,requireUnified=false
    if(key==='roomInteraction'&&(x.version!==1||!['approaching','turning','seating','working','rising'].includes(x.phase)||!Number.isFinite(x.lastTick)||x.lastTick>s.tick||![-1,1].includes(x.facing)||typeof x.signature!=='string'||x.signature.length>500||typeof x.task!=='string'||typeof x.fixture!=='string'))return false;
   }
  }
+ if(root.ICARUSDerelictOps&&!root.ICARUSDerelictOps.valid(s))return false;
  if(root.ICARUSForwardOps&&!root.ICARUSForwardOps.valid(s))return false;
  if(root.ICARUSDroneSchema&&!root.ICARUSDroneSchema.valid(s))return false;
  if(root.ICARUSExpeditionSchema&&!root.ICARUSExpeditionSchema.valid(s))return false;
@@ -37,5 +38,5 @@ function valid(s,requireModern=false,requireAnthology=false,requireUnified=false
  if(!object(s.universe?.systems)||!array(s.frontier?.jobs)||!array(s.logistics?.receipts)||!finiteMap(s.economy?.stock)||!finiteMap(s.economy?.feedstock))return false;
  return true;
 }
-const api={valid};if(typeof module==='object'&&module.exports){root.ICARUSSpecimenLife=require('./specimen-life');root.ICARUSForwardOps=require('./forward-ops');root.ICARUSDroneSchema=require('./drone-schema');root.ICARUSCharacterDesign=require('./character-design');root.ICARUSExpeditionSchema=require('./expedition-schema');module.exports=api;}else root.ICARUSWorldSchema=api;
+const api={valid};if(typeof module==='object'&&module.exports){root.ICARUSDerelictOps=require('./derelict-ops');root.ICARUSSpecimenLife=require('./specimen-life');root.ICARUSForwardOps=require('./forward-ops');root.ICARUSDroneSchema=require('./drone-schema');root.ICARUSCharacterDesign=require('./character-design');root.ICARUSExpeditionSchema=require('./expedition-schema');module.exports=api;}else root.ICARUSWorldSchema=api;
 })(globalThis);

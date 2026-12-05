@@ -4,6 +4,7 @@ const clamp=(n,a=0,b=100)=>Math.max(a,Math.min(b,n));
 function init(o){if(!o.behavior)o.behavior={version:1,state:o.dormant?'dormant':'sensing',energy:100,stamina:100,health:100,lastTick:-1,lastAttack:-100,steps:0,meals:0,trace:[]};return o.behavior;}
 function note(s,o,state,data={}){const b=init(o);if(b.state!==state){b.trace.push({at:s.tick,from:b.state,to:state,location:o.location,...data});b.trace=b.trace.slice(-64);}b.state=state;}
 function tick(s,env){const w=s.unifiedWorld;if(!w)return;for(const o of Object.values(w.organisms)){
+ if(o.derelictLife&&root.ICARUSDerelictOps){root.ICARUSDerelictOps.behave(s,o,env);continue;}
  if(o.life49&&root.ICARUSSpecimenLife){root.ICARUSSpecimenLife.behave(s,o,env);continue;}
  if(!['adult','juvenile'].includes(o.stage))continue;const b=init(o);if(b.lastTick===s.tick||s.tick%5!==0)continue;b.lastTick=s.tick;
  if(b.health<=0){note(s,o,'dead');continue;}
