@@ -1,0 +1,8 @@
+# Concurrent Expeditions & Derelict Reactivation
+
+Approved user scope, baseline Drone Patrol release6c6ed3d. One asteroid team plus one docked-collar derelict team, without a second shuttle or double-booked crew. Preserve ship coverage, finite supplies, return paths, known sources, calendar, authority, camp, drones and saves.
+
+A. Replace blanket launch exclusion with explicit destination/transport capacity. Keep one mission per destination; two shuttle missions still conflict. Stage/return through existing physical C01/C02 paths; block unsafe collar traversal/undocking. Preserve emergency roles aboard and independent debrief/cargo/suits.
+B. Persistent seeded dormant-vessel initial conditions, paid docking-power bootstrap and resumable electrical processes. Quiet/technical/biological/occupant/timing possibilities. No guaranteed encounter, reroll on redocking, sealed-lab release or reactivation of canonical dormant Xenomorphs. Established legacy worlds are not given invented past incidents or retroactive inhabitants.
+C. Source-backed derelict diagnostics/camera ecology/NPC contact and finite local timing disturbances. Reuse existing organism/entity registries and pixel renderer. Latent backstory is not recorded footage or crew knowledge. Local readings never rewind global time. Disconnected processes persist without omniscient reporting.
+D. Deterministic normal/adverse/persistence tests, actual parallel sorties, boot interruption, camera privacy/knowledge, long quiet operation, legacy migration and supplied-voyage/remote transport checks. Package matched cumulative source, exact hashes, explicit implemented/deferred boundaries and hardware limitations.
