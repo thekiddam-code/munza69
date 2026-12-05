@@ -1,3 +1,7 @@
+# Active development: Concurrent Expeditions & Derelict Reactivation
+
+Branch codex/concurrent-derelict-reactivation. Read the DERELICT_REACTIVATION_* handoff set before changing code. Preserve established voyages, actual physical mission capacity, seed-once dormant processes, source-backed views and finite power/biomass/provisions. Do not interpret seeded possibilities as recorded events. Full unknown-occupant combat and confirmed time-travel systems remain outside this delivery.
+
 # Current handoff: Drone Patrol & Fleet Maintenance
 
 Use codex/drone-patrol-maintenance. Read DRONE_PATROL_PLAN.md, DRONE_PATROL_ARCHITECTURE.md, DRONE_PATROL_README.md and DRONE_PATROL_VALIDATION.md. Extend existing two-chassis DroneOps, physical engineer service, escort and camera wall only. Preserve paid assembly/repairs, known-route patrols, explicit holds/recalls, current-site departure and last-contact uncertainty. Dock charging keeps ship energy reserves. Matched server/web update required for typed policy commands and exact ordinary-companion wire deduplication; restricted data is never referenced by that flag. Preserve voyage, camp privacy, calendar/authority/audio. No guaranteed live feed or free replacements; camp charging and hardware/native/AV remain deferred/unverified. Older handoffs are historical.

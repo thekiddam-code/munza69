@@ -1,0 +1,27 @@
+{
+  "input_unchanged": true,
+  "original_history_count": 44120,
+  "history_preserved_before_and_after": true,
+  "history_after_import": 44121,
+  "history_after_advance": 47138,
+  "crew_preserved": true,
+  "exact_save_reload": true,
+  "remote_read_only": true,
+  "telemetry_publish_max_bytes": 109791,
+  "telemetry_publish_failures": [],
+  "scope": "Supplied backup in isolated real browser/server. Aggregates only; no private input, state, records or images are published",
+  "actual_simulated_minutes": 7071,
+  "actual_simulated_days": 4.910416666666666,
+  "crew_after": 20,
+  "biology_totals": {
+    "observed": 4,
+    "collected": 1,
+    "escapes": 0,
+    "care": 1,
+    "repairs": 0,
+    "recaptured": 0,
+    "injuries": 0,
+    "deaths": 0
+  },
+  "audits": []
+}

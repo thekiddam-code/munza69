@@ -3896,7 +3896,7 @@ function evaluateExpeditionCommand(c){if(!canWriteWorld()||ICARUSBackupUI.busy()
 }
 function expeditionAutonomy(){missionDecisionTick()}
 
-function collarOperational(){return ICARUSMissionCapacity.collar(state)&&ICARUSShipSystems.power(state,'C02')>=.4&&!['sealed','jammed'].includes(physicalRoom('C02').door)&&ICARUSRepairPolicy.safe(atmosphereRoom('C02'));}
+function collarOperational(){const shuttleCycle=remote.missions.asteroid?.ops44?.stage;return !['airlock','depressurizing','repressurizing'].includes(shuttleCycle)&&ICARUSMissionCapacity.collar(state)&&ICARUSShipSystems.power(state,'C02')>=.4&&!['sealed','jammed'].includes(physicalRoom('C02').door)&&ICARUSRepairPolicy.safe(atmosphereRoom('C02'));}
 function fieldTick(){if(!canWriteWorld()||ICARUSBackupUI.busy())return;
  specimenTick();scienceTick();researchTick();expeditionAutonomy();
  for(const loc of ['derelict','asteroid']){

@@ -1,0 +1,29 @@
+{
+  "scope": "Isolated real browser, explicit available-crew fixture; actual paid missions, no outcomes injected",
+  "tick": 263,
+  "simultaneous_field_teams": true,
+  "independent_return": true,
+  "crew_count": 20,
+  "resource_audit": [],
+  "ship_route_rooms": {
+    "Dr. Voss": [
+      "B06",
+      "C02"
+    ],
+    "Jules Mercer": [
+      "A09",
+      "C01",
+      "C02",
+      "C04"
+    ],
+    "Priya Shah": [
+      "A04",
+      "C01",
+      "C02",
+      "C04"
+    ],
+    "Caleb Stone": [
+      "C02"
+    ]
+  }
+}

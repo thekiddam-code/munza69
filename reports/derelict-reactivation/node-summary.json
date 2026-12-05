@@ -1,0 +1,7 @@
+{
+  "tests": 178,
+  "pass": 178,
+  "fail": 0,
+  "skipped": 0,
+  "scope": "Seeded lifecycle, schema, resource/capacity, existing crew/creatures/knowledge/navigation/field/drone/camera/telemetry regressions"
+}

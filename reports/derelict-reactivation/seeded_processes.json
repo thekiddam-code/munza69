@@ -1,0 +1,143 @@
+{
+  "scope": "Explicit isolated seed fixtures, actual causal processes/camera renderer, not user-voyage events",
+  "cases": [
+    {
+      "seed": 4,
+      "kind": "biological",
+      "tick": 355,
+      "journal": [
+        {
+          "id": "WY-E1",
+          "at": 50,
+          "type": "operation",
+          "text": "Docking power energized the interrupted control-bus startup. No sealed compartment was opened.",
+          "node": null,
+          "reported": true
+        },
+        {
+          "id": "WY-E2",
+          "at": 79,
+          "type": "operation",
+          "text": "Normal startup checks completed; no incident identified.",
+          "node": null,
+          "reported": true
+        },
+        {
+          "id": "WY-E3",
+          "at": 205,
+          "type": "observation",
+          "text": "An unidentified small organism moved within a surviving camera view.",
+          "node": 20,
+          "reported": true
+        },
+        {
+          "id": "WY-E4",
+          "at": 205,
+          "type": "observation",
+          "text": "An unidentified small organism moved within a surviving camera view.",
+          "node": 20,
+          "reported": true
+        }
+      ],
+      "energy": 7.049999999999979,
+      "biomass": {
+        "initial": 6,
+        "available": 6,
+        "used": 0
+      },
+      "resource_audit": []
+    },
+    {
+      "seed": 7,
+      "kind": "occupants",
+      "tick": 85,
+      "journal": [
+        {
+          "id": "WY-E1",
+          "at": 50,
+          "type": "operation",
+          "text": "Docking power energized the interrupted control-bus startup. No sealed compartment was opened.",
+          "node": null,
+          "reported": true
+        },
+        {
+          "id": "WY-E2",
+          "at": 79,
+          "type": "operation",
+          "text": "Normal startup checks completed; no incident identified.",
+          "node": null,
+          "reported": true
+        },
+        {
+          "id": "WY-E3",
+          "at": 80,
+          "type": "observation",
+          "text": "Unidentified occupants appeared on a surviving compartment camera.",
+          "node": 6,
+          "reported": true
+        }
+      ],
+      "energy": 1.0800000000000007,
+      "biomass": {
+        "initial": 0,
+        "available": 0,
+        "used": 0
+      },
+      "resource_audit": []
+    },
+    {
+      "seed": 68,
+      "kind": "timing",
+      "tick": 650,
+      "journal": [
+        {
+          "id": "WY-E1",
+          "at": 50,
+          "type": "operation",
+          "text": "Docking power energized the interrupted control-bus startup. No sealed compartment was opened.",
+          "node": null,
+          "reported": true
+        },
+        {
+          "id": "WY-E2",
+          "at": 79,
+          "type": "operation",
+          "text": "Normal startup checks completed; no incident identified.",
+          "node": null,
+          "reported": true
+        },
+        {
+          "id": "WY-E3",
+          "at": 188,
+          "type": "observation",
+          "text": "Local Signal Room oscillator timestamps diverged from the authoritative ship clock; cause unconfirmed.",
+          "node": 21,
+          "reported": true
+        },
+        {
+          "id": "WY-E4",
+          "at": 308,
+          "type": "observation",
+          "text": "Local Signal Room oscillator timestamps diverged from the authoritative ship clock; cause unconfirmed.",
+          "node": 21,
+          "reported": true
+        },
+        {
+          "id": "WY-E5",
+          "at": 428,
+          "type": "observation",
+          "text": "Local Signal Room oscillator timestamps diverged from the authoritative ship clock; cause unconfirmed.",
+          "node": 21,
+          "reported": true
+        }
+      ],
+      "energy": 9.999999999999917,
+      "biomass": {
+        "initial": 0,
+        "available": 0,
+        "used": 0
+      },
+      "resource_audit": []
+    }
+  ]
+}

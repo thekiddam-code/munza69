@@ -1,5 +1,7 @@
 # ICARUS — Final Release Roadmap
 
+Concurrent Expeditions & Derelict Reactivation is **implemented and software-verified within documented bounds**: physical collar/shuttle deconfliction, retained ship crew, seeded once dormant-vessel conditions, paid/resumable startup and auxiliary repairs, finite harmless ecology/sheltering occupants/local clock readings, source-backed camera diagnostics and legacy continuity. Read DERELICT_REACTIVATION_VALIDATION.md and DERELICT_REACTIVATION_ARCHITECTURE.md for actual tests/scopes. Armed raider combat, confirmed temporal encounters, deeper external-character relationships and physical-device/final human refinement remain deferred. No retconned past, guaranteed activity, galaxy expansion or final-release declaration.
+
 Phase 4.9 living specimens is **implemented and software-verified within documented bounds; final hardware/human refinement remains**: finite local habitats, real paid acquisition and carrier/B03 delivery, species-specific visible life, physical care/repair/recovery and observation-limited UMBRA. See README_PHASE49.md and PHASE49_VALIDATION.md for exact campaign results and limits. This does not complete invasive experiment choreography, continuous corridor interception, full ecology, native hardware or final human art/story readiness. No galaxy expansion or audio-route change.
 
 This roadmap follows FINAL_DESIGN.md. Status is about demonstrated behavior, not aspiration. v1.4.1 is a focused stabilization batch, not a declaration of final release.

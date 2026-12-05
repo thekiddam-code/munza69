@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "tests_run": 6,
+  "passed_cases": [
+    "test_wy_collar_failure_holds_real_transit_and_recovery_resumes_without_teleport (__main__.DerelictIntegration.test_wy_collar_failure_holds_real_transit_and_recovery_resumes_without_teleport)",
+    "test_wy_parallel_actual_teams_camera_lights_reload_and_independent_return (__main__.DerelictIntegration.test_wy_parallel_actual_teams_camera_lights_reload_and_independent_return)",
+    "test_wy_real_docking_boot_interrupt_restart_no_reroll_and_explicit_offline_cameras (__main__.DerelictIntegration.test_wy_real_docking_boot_interrupt_restart_no_reroll_and_explicit_offline_cameras)",
+    "test_wy_received_fault_authorizes_real_paid_engineer_route_and_powered_recovery (__main__.DerelictIntegration.test_wy_received_fault_authorizes_real_paid_engineer_route_and_powered_recovery)",
+    "test_wy_seeded_living_processes_render_only_actual_available_sources_and_persist (__main__.DerelictIntegration.test_wy_seeded_living_processes_render_only_actual_available_sources_and_persist)",
+    "test_wy_seven_day_quiet_whole_engine_coupling_and_weekly_persistence (__main__.DerelictIntegration.test_wy_seven_day_quiet_whole_engine_coupling_and_weekly_persistence)"
+  ],
+  "failures": [],
+  "errors": []
+}

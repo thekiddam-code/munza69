@@ -1,0 +1,13 @@
+# Engineering changelog
+
+- Replaced global crew-mission exclusion with explicit destination and physical shuttle/collar capacity. Separate manifests reserve crew, suits, equipment and finite supplies; second sorties retain shipboard clinical/engineering coverage. Freight remains exclusive with the shuttle, not a separate docked collar.
+- Prevented staging crew from being counted as spare engineering/clinical coverage. Added real collar power/door/atmosphere and shared pressure-cycle gates; undocking remains blocked with crew out. Physical departure, separate field positions, independent return/debrief and cargo/suit custody reuse existing controllers.
+- Added a bounded persistent derelict process model with paid startup/backup energy, independent auxiliary power fault, qualified physical maintenance and source-backed diagnostics. No free repair or reset on reconnect/redock.
+- Added finite seeded harmless biology, sheltering unknown occupants and uncertain local timing readings through existing organism/entity registries. Quiet startup is the majority. Existing explored voyages remain established, and canonical military creatures remain dormant/sealed.
+- Extended existing camera descriptor, pixel render and Crew Follow with actual powered WY sources. All six destroyed cameras remain unusable. Unknown occupants have an unidentified visual role; no invented security expertise/allegiance.
+- Added a DTO-only camera-wall diagnostics section and one exact authenticated host maintenance command. Existing fencing, command deduplication, bounded wire previews and private/restricted channels remain. No audio, Sonar, sound library, TV, clock multiplier or native project changes.
+- Added deterministic normal/adverse/schema/conservation tests and real-browser parallel, bootstrap, repair, source visibility, persistence, pressure interruption, weekly transition and quiet-campaign coverage.
+
+During development, browser tests found an invalid assumed C02 machine-condition entry that blocked collar departure; the check now uses the existing airlock model. They also found initial docking-point chart0 being mistaken for a previously explored world; legacy detection now requires actual broader evidence. Maintenance selection now uses the qualified role selector rather than insisting on the first unavailable engineer. A camera test initially missed occupants while they legitimately sheltered under a dead camera; it now observes the actual powered startup window instead of forcing relocation or changing their behavior.
+
+These changes deepen the existing local anthology and operational continuity. Armed raids, confirmed physical time travel, new galaxy scope and guaranteed surveillance activity are not claimed.
