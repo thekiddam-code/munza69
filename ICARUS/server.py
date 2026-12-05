@@ -394,9 +394,13 @@ class Handler(http.server.SimpleHTTPRequestHandler):
      if self.path.endswith('/claim'):return self.respond(200,BRIDGE_SERVICE.claim(data.get('instance')))
      owner,generation=self.host_identity()
      if self.path.endswith('/heartbeat'):return self.respond(200,BRIDGE_SERVICE.heartbeat(owner,generation))
+     legacy=data.get('legacy')
+     if data.get('legacyCompanionFromTelemetry') is True:
+      primary=data.get('telemetry')
+      if not isinstance(legacy,dict) or not isinstance(primary,dict) or not isinstance(primary.get('companion'),dict):raise BridgeError(400,'Invalid ordinary companion mirror')
+      legacy={**legacy,'companion':primary['companion']}
      result=BRIDGE_SERVICE.publish(owner,generation,data.get('telemetry'),data.get('acks',[]),classified=data.get('classified'))
      # Legacy installed Android response stays the same; extra protocol-2 fields are opt-in.
-     legacy=data.get('legacy')
      if isinstance(legacy,dict) and len(json.dumps(legacy))<=14000:
       with LOCK:ICARUS_BRIDGE.update(telemetry=legacy,updated=time.time())
      return self.respond(200,result)
