@@ -1,8 +1,8 @@
 /* Read-only source descriptors. Expansion is presentation only, never a second world. */
 (function(root){'use strict';
 const deadCameras=[3,8,12,19,22,24],groups=['ship','asteroid','derelict'];
-function baseLink(s){const d=s.remoteCore?.derelict;if(s.navigation&&(s.navigation.current!=='HOME'||s.navigation.phase!=='orbit'))return {ok:false,reason:'Ship is away from the derelict docking site'};if(d?.docking!=='docked')return {ok:false,reason:'Derelict network not docked'};if((s.power??0)<35||(s.equipment?.B07?.condition??0)<30)return {ok:false,reason:'Ship security power or receiver unavailable'};return {ok:true,reason:'Read-only docked WY camera network'};}
-function link(s){const b=baseLink(s);return b.ok&&root.ICARUSDerelictOps&&!root.ICARUSDerelictOps.cameraReady(s)?{ok:false,reason:'WY power bootstrap / '+s.derelictOps.phase}:b;}
+function baseLink(s){const d=s.remoteCore?.derelict;if(s.navigation&&(s.navigation.current!=='HOME'||s.navigation.phase!=='orbit'))return {ok:false,reason:'Ship is away from the derelict docking site'};if(d?.docking!=='docked')return {ok:false,reason:'Derelict network not docked'};if((s.power??0)<35||(s.equipment?.B07?.condition??0)<30||(root.ICARUSShipSystems?.power(s,'B07')??1)<.2)return {ok:false,reason:'Ship security power or receiver unavailable'};return {ok:true,reason:'Read-only docked WY camera network'};}
+function link(s){const b=baseLink(s);if(!b.ok)return b;if(root.ICARUSDerelictOps&&!root.ICARUSDerelictOps.connected(s))return {ok:false,reason:'WY docking gateway or receiver power unavailable'};return root.ICARUSDerelictOps&&!root.ICARUSDerelictOps.cameraReady(s)?{ok:false,reason:'WY power bootstrap / '+s.derelictOps.phase}:b;}
 function missions(s){return ['asteroid','derelict'].map(location=>{
  const m=s.remoteCore?.missions?.[location],drones=location==='asteroid'?Object.values(s.droneOperations?.drones||{}).filter(d=>['outbound','field','homebound','stranded'].includes(d.lastReport?.stage)||(d.mission&&d.lastReport?.stage==='docked')):[];
  if(!m&&!drones.length)return {location,active:false,label:'NO ACTIVE MISSION',id:null};
