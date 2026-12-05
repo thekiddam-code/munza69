@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "tests_run": 1,
+  "passed_cases": [
+    "test_patrol_sensor_damage_uses_real_dock_engineer_and_paid_parts (__main__.PatrolUI.test_patrol_sensor_damage_uses_real_dock_engineer_and_paid_parts)"
+  ],
+  "failures": [],
+  "errors": []
+}

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "tests_run": 3,
+  "passed_cases": [
+    "test_patrol_actual_launch_follow_camera_policy_and_midflight_restart (__main__.PatrolUI.test_patrol_actual_launch_follow_camera_policy_and_midflight_restart)",
+    "test_patrol_genuine_overlap_handoff_and_bounded_long_operation (__main__.PatrolUI.test_patrol_genuine_overlap_handoff_and_bounded_long_operation)",
+    "test_patrol_signal_interruption_withholds_image_and_keeps_last_report_historical (__main__.PatrolUI.test_patrol_signal_interruption_withholds_image_and_keeps_last_report_historical)"
+  ],
+  "failures": [],
+  "errors": []
+}

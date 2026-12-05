@@ -1,0 +1,147 @@
+{
+  "scope": "Actual isolated paid assembly, launch and three simulated days of patrol; crew-expedition readiness deferred to isolate patrols; no drone/map/outcome injected",
+  "tick": 4839,
+  "stats": {
+    "launches": 16,
+    "coveredMinutes": 4362,
+    "gapMinutes": 477
+  },
+  "handoffs": [
+    {
+      "at": 519,
+      "from": null,
+      "to": "DRONE-1",
+      "node": 0,
+      "overlap": false
+    },
+    {
+      "at": 798,
+      "from": "DRONE-1",
+      "to": "DRONE-2",
+      "node": 0,
+      "overlap": true
+    },
+    {
+      "at": 1068,
+      "from": "DRONE-2",
+      "to": "DRONE-1",
+      "node": 0,
+      "overlap": true
+    },
+    {
+      "at": 1359,
+      "from": "DRONE-1",
+      "to": "DRONE-2",
+      "node": 0,
+      "overlap": true
+    },
+    {
+      "at": 1629,
+      "from": "DRONE-2",
+      "to": "DRONE-1",
+      "node": 0,
+      "overlap": true
+    },
+    {
+      "at": 1919,
+      "from": "DRONE-1",
+      "to": "DRONE-2",
+      "node": 0,
+      "overlap": true
+    },
+    {
+      "at": 2190,
+      "from": "DRONE-2",
+      "to": "DRONE-1",
+      "node": 0,
+      "overlap": true
+    },
+    {
+      "at": 2480,
+      "from": "DRONE-1",
+      "to": "DRONE-2",
+      "node": 0,
+      "overlap": true
+    },
+    {
+      "at": 2751,
+      "from": "DRONE-2",
+      "to": "DRONE-1",
+      "node": 0,
+      "overlap": true
+    },
+    {
+      "at": 3041,
+      "from": "DRONE-1",
+      "to": "DRONE-2",
+      "node": 0,
+      "overlap": true
+    },
+    {
+      "at": 3311,
+      "from": "DRONE-2",
+      "to": "DRONE-1",
+      "node": 0,
+      "overlap": true
+    },
+    {
+      "at": 3602,
+      "from": "DRONE-1",
+      "to": "DRONE-2",
+      "node": 0,
+      "overlap": true
+    },
+    {
+      "at": 3872,
+      "from": "DRONE-2",
+      "to": "DRONE-1",
+      "node": 0,
+      "overlap": true
+    },
+    {
+      "at": 4163,
+      "from": "DRONE-1",
+      "to": "DRONE-2",
+      "node": 0,
+      "overlap": true
+    },
+    {
+      "at": 4433,
+      "from": "DRONE-2",
+      "to": "DRONE-1",
+      "node": 0,
+      "overlap": true
+    },
+    {
+      "at": 4724,
+      "from": "DRONE-1",
+      "to": "DRONE-2",
+      "node": 0,
+      "overlap": true
+    }
+  ],
+  "drones": [
+    {
+      "id": "DRONE-1",
+      "stage": "docked",
+      "battery": 38.199999999997736,
+      "charged": 734,
+      "used": 695.8000000000022,
+      "condition": 96.7119999999843,
+      "missions": 9
+    },
+    {
+      "id": "DRONE-2",
+      "stage": "field",
+      "battery": 56.299999999997624,
+      "charged": 705,
+      "used": 648.7000000000022,
+      "condition": 96.93599999998537,
+      "missions": 9
+    }
+  ],
+  "history_count": 17,
+  "crew": 20,
+  "drone_audit": [],
+  "resource_audit": []
+}

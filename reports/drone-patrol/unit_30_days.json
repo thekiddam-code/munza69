@@ -1,0 +1,32 @@
+{
+  "scope": "Thirty simulated days in finite unit fixture with no ship production or engineering workers; not a whole-ship soak",
+  "ticks": 43200,
+  "stats": {
+    "launches": 15,
+    "coveredMinutes": 4654,
+    "gapMinutes": 38546
+  },
+  "reason": "Conserving ship energy or repair reserve",
+  "energy": 12,
+  "registeredChassis": 2,
+  "historyCount": 15,
+  "handoffCount": 15,
+  "drones": [
+    {
+      "id": "DRONE-1",
+      "stage": "docked",
+      "battery": 4.499999999999673,
+      "condition": 96.68099999998415,
+      "missions": 8
+    },
+    {
+      "id": "DRONE-2",
+      "stage": "docked",
+      "battery": 53.70000000004087,
+      "condition": 97.1509999999864,
+      "missions": 7
+    }
+  ],
+  "droneAudit": [],
+  "economyAudit": []
+}

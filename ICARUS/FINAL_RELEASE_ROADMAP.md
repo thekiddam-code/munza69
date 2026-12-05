@@ -117,3 +117,8 @@ Implemented: connected authoritative ship transit/cameras, individual source-bas
 ## Living Field Camp
 
 Implemented: bounded needs-based visiting-team stopovers, persistent occupancy/progress, finite ration/power use, qualified inspections/minor repairs, lookout rotation, physical recall exit, source-backed exterior activity and private shelters. Verification is in LIVING_FIELD_CAMP_VALIDATION.md. This deepens the existing camp and ordinary crew life, without universe expansion. Refinement: local movement/art and balance need sustained human review. Deferred: overnight/medical services, independent relief/resupply and camp drone servicing. Not verified: physical Windows/Samsung/native/TV/AV readiness. Final-release completeness is not inferred from automated checks.
+
+
+## Drone Patrol & Fleet Maintenance
+
+Implemented: received-safe-route monitoring, finite ship-dock rotation and paid maintenance including sensor-only faults, crew-escort priority, live camera follow, coverage reasons and uncertain last-contact retrieval proposals. Automatic tests and actual campaign evidence are in DRONE_PATROL_VALIDATION.md. This improves watchability and operational depth within the existing world. Refine balance/human UX; defer camp drone power/services, larger fleets and new environments. Physical Windows/Samsung/native/TV/AV and final-release readiness remain unverified.
