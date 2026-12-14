@@ -1,0 +1,91 @@
+{
+  "scope": "Actual whole engine with explicit docking/crew-readiness fixture, travel hold, crew-mission autonomy and drones disabled to isolate quiet derelict coupling; not a normal all-systems autonomy campaign",
+  "simulated_minutes": 10080,
+  "checkpoints": [
+    {
+      "day": 1,
+      "tick": 1490,
+      "crew": 20,
+      "deaths": 0,
+      "phase": "online",
+      "received_energy": 18.399999999999316,
+      "spent_energy": 14.409999999999737,
+      "reserve": 3.99,
+      "journal": 2,
+      "resource_audit": []
+    },
+    {
+      "day": 2,
+      "tick": 2930,
+      "crew": 20,
+      "deaths": 0,
+      "phase": "online",
+      "received_energy": 32.79999999999645,
+      "spent_energy": 28.810000000001704,
+      "reserve": 3.99,
+      "journal": 2,
+      "resource_audit": []
+    },
+    {
+      "day": 3,
+      "tick": 4370,
+      "crew": 20,
+      "deaths": 0,
+      "phase": "online",
+      "received_energy": 47.19999999999359,
+      "spent_energy": 43.20999999999997,
+      "reserve": 3.99,
+      "journal": 2,
+      "resource_audit": []
+    },
+    {
+      "day": 4,
+      "tick": 5810,
+      "crew": 20,
+      "deaths": 0,
+      "phase": "online",
+      "received_energy": 61.59999999999072,
+      "spent_energy": 57.60999999999711,
+      "reserve": 3.99,
+      "journal": 2,
+      "resource_audit": []
+    },
+    {
+      "day": 5,
+      "tick": 7250,
+      "crew": 20,
+      "deaths": 0,
+      "phase": "online",
+      "received_energy": 75.99999999999638,
+      "spent_energy": 72.00999999999993,
+      "reserve": 3.99,
+      "journal": 2,
+      "resource_audit": []
+    },
+    {
+      "day": 6,
+      "tick": 8690,
+      "crew": 20,
+      "deaths": 0,
+      "phase": "online",
+      "received_energy": 90.40000000000374,
+      "spent_energy": 86.4100000000073,
+      "reserve": 3.99,
+      "journal": 2,
+      "resource_audit": []
+    },
+    {
+      "day": 7,
+      "tick": 10130,
+      "crew": 20,
+      "deaths": 0,
+      "phase": "online",
+      "received_energy": 104.80000000001111,
+      "spent_energy": 100.81000000001467,
+      "reserve": 3.99,
+      "journal": 2,
+      "resource_audit": []
+    }
+  ],
+  "exact_reload": true
+}

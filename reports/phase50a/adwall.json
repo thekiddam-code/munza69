@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "tests_run": 3,
+  "passed_cases": [
+    "test_wall_active_mission_lights_open_matching_bank_without_dispatching (__main__.CameraOperations.test_wall_active_mission_lights_open_matching_bank_without_dispatching)",
+    "test_wall_pins_and_cycle_keep_camera_state_separate_from_world (__main__.CameraOperations.test_wall_pins_and_cycle_keep_camera_state_separate_from_world)",
+    "test_wall_three_banks_damaged_feeds_relocation_preferences_and_no_world_mutation (__main__.CameraOperations.test_wall_three_banks_damaged_feeds_relocation_preferences_and_no_world_mutation)"
+  ],
+  "failures": [],
+  "errors": [],
+  "skipped": []
+}

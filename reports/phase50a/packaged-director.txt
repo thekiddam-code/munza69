@@ -1,0 +1,9 @@
+test_activity_camera_and_preferences (__main__.Director.test_activity_camera_and_preferences) ... ok
+test_activity_derelict_camera_and_signal_loss (__main__.Director.test_activity_derelict_camera_and_signal_loss) ... ok
+test_activity_received_drone_evidence (__main__.Director.test_activity_received_drone_evidence) ... ok
+test_activity_remote (__main__.Terminal.test_activity_remote) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 62.367s
+
+OK
