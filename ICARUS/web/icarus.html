@@ -4278,6 +4278,10 @@ if(ICARUSEdition.core){
  ICARUSRecordTransfer.host(id=>ICARUSDroneOps.receivedRecord(state,id));
  const expeditionUI=ICARUSExpeditionUI.create(ICARUSCommandUI.area('missions','active'),c=>expeditionCommand(c),name=>{observationUI.follow(name);ICARUSCommandUI.navigate('operations','watch');});
  let directorReports=null;
+ function currentDirectorReports(){
+  if(directorReports?.tick!==state.tick)directorReports=ICARUSOperationalView.project(state,Date.now());
+  return directorReports;
+ }
  const director=ICARUSActivityDirector.create(observationUI,{lights:missionLights,openWall:()=>{commandUI.navigate('operations','watch');refreshObservation();},canvas:pixelPrimary,drone:droneUI,field:expeditionUI,openField:()=>commandUI.navigate('missions','active')});
  const biologyUI=ICARUSSpecimenUI.create(ICARUSCommandUI.area('ship','systems'),biologyCommand,id=>{observationUI.pick(id);commandUI.navigate('operations','watch');});
  const engineeringUI=ICARUSEngineeringUI.create(ICARUSCommandUI.area('ship','systems'),c=>{const r=engineeringCommand(c);engineeringUI.consume(ICARUSShipSystems.project(state));return r;});
@@ -4287,7 +4291,9 @@ if(ICARUSEdition.core){
  let firstObservationRefresh=true;
  function refreshObservation(){const visible=e=>!!e&&e.getClientRects().length>0;if(!firstObservationRefresh&&!visible(pixelPrimary)&&!visible(observationUI.box)&&!visible(schematicMount)&&!visible(engineeringUI.box)&&!visible(biologyUI.box)&&!visible(expeditionUI.box)&&!visible(droneUI.box))return;firstObservationRefresh=false;const externalCamera=observationUI.group!=='ship',detailed=pixelEnabled||externalCamera;pixelPrimary.hidden=!detailed||observation.view;$('camera-scene').classList.toggle('pixel-active',detailed&&!observation.view);pixelStyleButton.disabled=externalCamera;pixelStyleButton.textContent=externalCamera?'Field / derelict feeds use detailed cameras':pixelEnabled?'Use classic schematic camera':'Use detailed pixel camera';$('camcycle').disabled=detailed&&!observation.view;$('camscan').disabled=detailed&&!observation.view;if(observation.view)$('camcoverage').textContent='RECONSTRUCTION FROM SAVED MOVEMENT FRAMES — not video';const v=ICARUSObservation.project(state,Date.now());observationUI.consume(v,{paused,field:ICARUSDroneOps.project(state,droneEnvironment(),true,true)});schematic.consume(v);const shipSystems=ICARUSShipSystems.project(state);engineeringUI.consume(shipSystems);const biology=ICARUSSpecimenLife.project(state,biologyEnvironment()),expeditions=expeditionProjection(),exploration=ICARUSDroneOps.project(state,droneEnvironment(),false,true);
  biologyUI.consume(biology);expeditionUI.consume(expeditions);droneUI.consume(exploration,{paused},v);
- director.consume(v,{paused,shipSystems,catchingUp:ICARUSRuntimeDiagnostics.catchingUp,biology,expeditions,exploration,operations:directorReports,surveillance:{missions:ICARUSCameraOps.missions(state),derelict:{operation:ICARUSDerelictOps.project(state)}}});}
+ // Refresh the bounded public reports before displaying a new tick. Otherwise
+ // a review can acknowledge an older report set than the visible cameras.
+ director.consume(v,{paused,shipSystems,catchingUp:ICARUSRuntimeDiagnostics.catchingUp,biology,expeditions,exploration,operations:currentDirectorReports(),surveillance:{missions:ICARUSCameraOps.missions(state),derelict:{operation:ICARUSDerelictOps.project(state)}}});}
  window.ICARUSObservationLive={camera:observationUI,schematic};ICARUSBoot.stage('cameras','ready','Live surveillance UI installed; feed availability still depends on actual power/privacy');
  refreshObservation();setInterval(()=>{if(!document.hidden&&ICARUSRuntimeDiagnostics.uiDue('observation-ui',1000,2000))ICARUSRuntimeDiagnostics.measure('observation-ui',()=>refreshObservation());},1000);
  document.addEventListener('icarus-observation-room',e=>{observationUI.pick(e.detail.id);commandUI.navigate('operations','watch');});
